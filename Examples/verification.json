@@ -1,0 +1,20 @@
+{
+  "Passed": true,
+  "Package": "TXTextControl.TXSheetControl.Server",
+  "Version": "2.0.0",
+  "Checks": [
+    "Generated XLSX reopens without import warnings",
+    "Worksheet count is retained",
+    "Worksheet name is retained",
+    "PDF is a nonempty PDF document",
+    "Original input bytes are unchanged",
+    "Both edited numeric inputs persist",
+    "Dependent formula and total persist",
+    "Exported XLSX retains SUM without a cached value",
+    "Unrelated worksheet content survives",
+    "Source workbook retains its original values",
+    "Untouched cell formatting survives",
+    "Invalid XLSX rejects without replacing the open document"
+  ],
+  "Count": 12
+}

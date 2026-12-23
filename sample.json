@@ -1,0 +1,10 @@
+{
+  "key": "03-edit",
+  "date": "2026-12-25",
+  "slot": "a",
+  "title": "How to Read, Edit and Write Excel Files in C# .NET",
+  "slug": "read-edit-write-excel-files-csharp",
+  "project": "EditExcelFile",
+  "repository": "TXSheetControl.CSharp.ReadEditWriteExcel",
+  "featured": true
+}
